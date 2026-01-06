@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.container {
+  display: flex;
+  gap: 40px;
+}
+
+.products, .cart {
+  width: 300px;
+}
+
+li {
+  cursor: pointer;
+  padding: 6px;
+  border-bottom: 1px solid #ddd;
+}
+
+li:hover {
+  background: #f0f0f0;
+}
+
+button {
+  padding: 10px;
+  width: 100%;
+  margin-top: 10px;
+}
